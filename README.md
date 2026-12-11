@@ -32,8 +32,6 @@ The common thread: I want to work where **data, infrastructure and models meet**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 **Going deeper into**<br>
@@ -62,7 +60,7 @@ I'm looking for my first professional opportunity in tech — an internship or j
 If you're building something in data, cloud or AI and need someone who learns fast and doesn't panic, let's talk — you can find me on [LinkedIn](https://www.linkedin.com/in/nieves-casado/).
 
 <div align="center">
-  <sub>Nieves Casado Vicente · Spain · Open to data, cloud &amp; AI opportunities</sub>
+  <sub>Nieves Casado Vicente · Spain · Open to new opportunities</sub>
 </div>
 
 
