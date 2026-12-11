@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.svg" alt="Nieves Casado Vicente — ASIR 2027 — Data, Cloud & AI" width="100%">
+  <img src="banner.svg" alt="Nieves Casado — ASIR — Data, Cloud & AI" width="100%">
 </div>
 
 ## Hi, I'm Nieves 👋
