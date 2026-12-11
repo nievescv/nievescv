@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
-  <title id="title">Nieves Casado Vicente — ASIR 2026 — Data, Cloud and AI</title>
-  <desc id="desc">Dark banner with the name Nieves Casado Vicente, ASIR class of 2026, and an orbit graphic connecting data, cloud and AI.</desc>
+  <title id="title">Nieves Casado — ASIR — Data, Cloud and AI</title>
+  <desc id="desc">Dark banner with the name Nieves Casado, ASIR, Big Data and AI specialization, and an orbit graphic connecting data, cloud and AI.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -40,15 +40,15 @@
   <ellipse cx="965" cy="160" rx="330" ry="250" fill="url(#glow)"/>
 
   <!-- left: identity -->
-  <rect x="72" y="84" width="44" height="3" rx="1.5" fill="url(#accent)"/>
+  <rect x="72" y="76" width="48" height="3" rx="1.5" fill="url(#accent)"/>
 
-  <text class="mono" x="72" y="119" font-size="12" letter-spacing="3.6" fill="#2EE6C5">ASIR · CLASS OF 2027</text>
+  <text class="mono" x="72" y="108" font-size="12" letter-spacing="3.6" fill="#2EE6C5">ASIR</text>
 
-  <text class="sans" x="72" y="178" font-size="54" font-weight="700" letter-spacing="-1.2" fill="#F4F8FF">Nieves Casado Vicente</text>
+  <text class="sans" x="72" y="172" font-size="64" font-weight="700" letter-spacing="-1.4" fill="#F4F8FF">Nieves Casado</text>
 
-  <text class="sans" x="72" y="214" font-size="20" fill="#9FB0C9">Systems &amp; networks today. <tspan fill="#DCE8FF" font-weight="600">Data, cloud &amp; AI</tspan> next.</text>
+  <text class="sans" x="72" y="208" font-size="20" fill="#9FB0C9">Systems &amp; networks today. <tspan fill="#DCE8FF" font-weight="600">Data, cloud &amp; AI</tspan> next.</text>
 
-  <text class="mono" x="72" y="256" font-size="10.5" letter-spacing="2.4" fill="#6E86A6">HPE/UAX · BIG DATA &amp; AI SPECIALIZATION · SPAIN</text>
+  <text class="mono" x="72" y="250" font-size="10.5" letter-spacing="2.4" fill="#6E86A6">BIG DATA &amp; AI SPECIALIZATION</text>
 
   <!-- right: data / cloud / ai orbit -->
   <g>
