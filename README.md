@@ -53,6 +53,13 @@ That gave me three habits I use every day:
 - 📊 Completing the **Big Data & AI specialization** (HPE · Universidad Alfonso X el Sabio) — Python, exploratory analysis, feature engineering and model evaluation.
 - 🧪 Turning coursework into a public portfolio, one documented project at a time.
 
+## Featured project
+
+**[mini-nortelog-k8s](https://github.com/nievescv/mini-nortelog-k8s)** — a local Kubernetes lab built with **k3d** for a fictional logistics company: an nginx site, a simulated shipment-tracking service, PostgreSQL and Adminer behind a single **Traefik** ingress. Cluster, secret, deploy and test are four Make targets (`make cluster secret deploy test`), and **GitHub Actions** validates and rebuilds the environment on a clean cluster. The repo also includes runbooks, an ADR and documented failure tests — self-healing, scaling, rollback and persistence.
+
+`Kubernetes` · `k3d` · `K3s` · `Traefik` · `PostgreSQL` · `Docker` · `GitHub Actions`
+
+
 ## Let's build something
 
 I'm looking for my first professional opportunity in tech — an internship or junior role where I can own real problems, learn from a team that has seen more, and bring calm, clear communication from day one.
