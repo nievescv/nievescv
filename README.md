@@ -53,9 +53,10 @@ De ahí saqué tres hábitos que uso cada día:
 - 📊 Cursando la **especialización en Big Data e IA** (HPE · Universidad Alfonso X el Sabio): Python, análisis exploratorio, ingeniería de características y evaluación de modelos.
 - 🧪 Convirtiendo los proyectos de clase en un portfolio público, un proyecto documentado cada vez.
 
-## Proyecto destacado
+## Proyectos destacados
 
-### [mini-nortelog-k8s](https://github.com/nievescv/mini-nortelog-k8s) 
+### [mini-nortelog-k8s](https://github.com/nievescv/mini-nortelog-k8s)
+
 Un laboratorio local de Kubernetes construido con **k3d** para una empresa ficticia de logística: una web corporativa con nginx, un servicio simulado de seguimiento de envíos, PostgreSQL y Adminer detrás de un único Ingress de **Traefik**. El clúster, el Secret, el despliegue y las pruebas son cuatro objetivos de Make (`make cluster secret deploy test`), y **GitHub Actions** valida y reconstruye el entorno en un clúster limpio. El repositorio incluye además runbooks, un ADR y pruebas de fallo documentadas: autorreparación, escalado, rollback y persistencia.
 
 `Kubernetes` · `k3d` · `K3s` · `Traefik` · `PostgreSQL` · `Docker` · `GitHub Actions`
@@ -69,7 +70,7 @@ Un laboratorio de Kubernetes para los servicios internos de una biblioteca munic
 ## Certificaciones
 
 - **AWS Academy Graduate - Cloud Foundations - Training Badge** — AWS Academy · [credencial en Credly](https://www.credly.com/badges/76be91a4-7724-4fd2-99c1-5ab793890df1/linked_in_profile)
-- **Certified Phishing Prevention Specialist (CPPS)** — Hack & Fix Academy · ID de credencial: `7456-3948-3748-7782` · 
+- **Certified Phishing Prevention Specialist (CPPS)** — Hack & Fix Academy · ID de credencial: `7456-3948-3748-7782` · [verificar](https://academy.hackandfix.com/cert-verify/)
 
 ## Construyamos algo
 
