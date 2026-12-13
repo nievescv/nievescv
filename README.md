@@ -55,7 +55,8 @@ De ahí saqué tres hábitos que uso cada día:
 
 ## Proyecto destacado
 
-**[mini-nortelog-k8s](https://github.com/nievescv/mini-nortelog-k8s)** — un laboratorio local de Kubernetes construido con **k3d** para una empresa ficticia de logística: una web corporativa con nginx, un servicio simulado de seguimiento de envíos, PostgreSQL y Adminer detrás de un único Ingress de **Traefik**. El clúster, el Secret, el despliegue y las pruebas son cuatro objetivos de Make (`make cluster secret deploy test`), y **GitHub Actions** valida y reconstruye el entorno en un clúster limpio. El repositorio incluye además runbooks, un ADR y pruebas de fallo documentadas: autorreparación, escalado, rollback y persistencia.
+### [mini-nortelog-k8s](https://github.com/nievescv/mini-nortelog-k8s) 
+Un laboratorio local de Kubernetes construido con **k3d** para una empresa ficticia de logística: una web corporativa con nginx, un servicio simulado de seguimiento de envíos, PostgreSQL y Adminer detrás de un único Ingress de **Traefik**. El clúster, el Secret, el despliegue y las pruebas son cuatro objetivos de Make (`make cluster secret deploy test`), y **GitHub Actions** valida y reconstruye el entorno en un clúster limpio. El repositorio incluye además runbooks, un ADR y pruebas de fallo documentadas: autorreparación, escalado, rollback y persistencia.
 
 `Kubernetes` · `k3d` · `K3s` · `Traefik` · `PostgreSQL` · `Docker` · `GitHub Actions`
 
