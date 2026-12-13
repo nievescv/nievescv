@@ -1,26 +1,26 @@
 <div align="center">
-  <img src="banner.svg" alt="Nieves Casado — ASIR — Data, Cloud & AI" width="100%">
+  <img src="banner.svg" alt="Nieves Casado — ASIR — Datos, Cloud e IA" width="100%">
 </div>
 
-## Hi, I'm Nieves 👋
+## Hola, soy Nieves 👋
 
-I'm in my final year of **ASIR** — the Spanish Advanced Diploma in Network & Systems Administration — graduating in 2027. I'm steering my career toward the intersection of **data, cloud and AI**.
+Estoy en mi último año del **Grado Superior en Administración de Sistemas Informáticos en Red (ASIR)** y termino en 2027. Estoy orientando mi carrera hacia el punto donde se cruzan **datos, cloud e IA**.
 
-What I enjoy is the moment systems stop being abstract: clean data a model can trust, infrastructure that behaves predictably under pressure, and documentation that lets the next person move faster. I'm early in that journey, and I'm building in public as I go.
+Lo que más disfruto es el momento en el que los sistemas dejan de ser abstractos: datos limpios en los que un modelo pueda confiar, infraestructura que se comporta de forma predecible bajo presión y documentación que permite que la siguiente persona avance más rápido. Estoy al principio de ese camino y comparto el proceso a medida que avanzo.
 
-## Where I'm heading
+## Hacia dónde voy
 
-| 🗄️ Data | ☁️ Cloud | 🧠 AI |
+| 🗄️ Datos | ☁️ Cloud | 🧠 IA |
 |:---|:---|:---|
-| SQL & relational modelling | Linux & Docker | ML fundamentals |
-| EDA & feature engineering | AWS fundamentals | Model evaluation |
-| Data quality & bias checks | Bash automation | Bias analysis |
+| SQL y modelado relacional | Linux y Docker | Fundamentos de ML |
+| EDA e ingeniería de características | Fundamentos de AWS | Evaluación de modelos |
+| Calidad de datos y control de sesgo | Automatización con Bash | Análisis de sesgo |
 
-The common thread: I want to work where **data, infrastructure and models meet** — and where "it works" also means secure, documented and reproducible.
+El hilo conductor: quiero trabajar donde se encuentran **datos, infraestructura y modelos**, y donde «funciona» también implica seguridad, documentación y reproducibilidad.
 
-## Toolkit
+## Herramientas
 
-**Comfortable with**<br>
+**Con soltura en**<br>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=0B0F19)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -28,60 +28,54 @@ The common thread: I want to work where **data, infrastructure and models meet**
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Building with**<br>
+**Construyendo con**<br>
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-**Going deeper into**<br>
-`AWS` · `cloud architecture` · `data pipelines` · `MLOps`
+**Profundizando en**<br>
+`AWS` · `arquitectura cloud` · `pipelines de datos` · `MLOps`
 
-## What I bring from outside IT
+## Lo que aporto desde fuera de la informática
 
-Before moving into IT, I worked in **audiovisual production** and **customer service** — environments where the deadline is fixed, the client is watching, and something always goes wrong at the worst moment.
+Antes de pasar al sector tecnológico, trabajé en **producción audiovisual** y **atención al cliente**: entornos en los que el plazo es fijo, el cliente está mirando y algo siempre sale mal en el peor momento.
 
-That gave me three habits I use every day:
+De ahí saqué tres hábitos que uso cada día:
 
-- **Real-time troubleshooting** — finding the root cause while the clock is running, not after.
-- **Plain-language communication** — telling users what broke, what I'm doing about it, and when it will be back.
-- **Composure** — pressure is the normal condition, not an emergency.
+- **Diagnóstico en tiempo real** — encontrar la causa raíz mientras el reloj corre, no después.
+- **Comunicación sin tecnicismos** — explicar al usuario qué ha fallado, qué estoy haciendo y cuándo volverá a funcionar.
+- **Temple** — la presión es la condición normal, no una emergencia.
 
-## Right now
+## Ahora mismo
 
-- 🎓 Finishing **ASIR at XTART** — systems, networking, security, databases and web services.
-- 📊 Completing the **Big Data & AI specialization** (HPE · Universidad Alfonso X el Sabio) — Python, exploratory analysis, feature engineering and model evaluation.
-- 🧪 Turning coursework into a public portfolio, one documented project at a time.
+- 🎓 Terminando **ASIR en XTART** — sistemas, redes, seguridad, bases de datos y servicios web.
+- 📊 Cursando la **especialización en Big Data e IA** (HPE · Universidad Alfonso X el Sabio): Python, análisis exploratorio, ingeniería de características y evaluación de modelos.
+- 🧪 Convirtiendo los proyectos de clase en un portfolio público, un proyecto documentado cada vez.
 
-## Featured project
+## Proyecto destacado
 
-**[mini-nortelog-k8s](https://github.com/nievescv/mini-nortelog-k8s)** — a local Kubernetes lab built with **k3d** for a fictional logistics company: an nginx site, a simulated shipment-tracking service, PostgreSQL and Adminer behind a single **Traefik** ingress. Cluster, secret, deploy and test are four Make targets (`make cluster secret deploy test`), and **GitHub Actions** validates and rebuilds the environment on a clean cluster. The repo also includes runbooks, an ADR and documented failure tests — self-healing, scaling, rollback and persistence.
+**[mini-nortelog-k8s](https://github.com/nievescv/mini-nortelog-k8s)** — un laboratorio local de Kubernetes construido con **k3d** para una empresa ficticia de logística: una web corporativa con nginx, un servicio simulado de seguimiento de envíos, PostgreSQL y Adminer detrás de un único Ingress de **Traefik**. El clúster, el Secret, el despliegue y las pruebas son cuatro objetivos de Make (`make cluster secret deploy test`), y **GitHub Actions** valida y reconstruye el entorno en un clúster limpio. El repositorio incluye además runbooks, un ADR y pruebas de fallo documentadas: autorreparación, escalado, rollback y persistencia.
 
 `Kubernetes` · `k3d` · `K3s` · `Traefik` · `PostgreSQL` · `Docker` · `GitHub Actions`
 
+### [biblioteca-municipal-kubernetes](https://github.com/nievescv/biblioteca-municipal-kubernetes)
 
-## Let's build something
+Un laboratorio de Kubernetes para los servicios internos de una biblioteca municipal: una web nginx y un catálogo simulado, con una base **Kustomize** reutilizable y dos overlays (desarrollo y producción). Un **Makefile** concentra el ciclo de vida —validación, despliegue, pruebas, estado y borrado— y el repositorio documenta siete comprobaciones reales sobre k3d, desde la convivencia de ambos entornos hasta el fallo controlado de la validación.
 
-I'm looking for my first professional opportunity in tech — an internship or junior role where I can own real problems, learn from a team that has seen more, and bring calm, clear communication from day one.
+`Kubernetes` · `Kustomize` · `Make` · `nginx` · `k3d` / `k3s`
 
-If you're building something in data, cloud or AI and need someone who learns fast and doesn't panic, let's talk — you can find me on [LinkedIn](https://www.linkedin.com/in/nieves-casado/).
+## Certificaciones
+
+- **AWS Academy Graduate - Cloud Foundations - Training Badge** — AWS Academy · [credencial en Credly](https://www.credly.com/badges/76be91a4-7724-4fd2-99c1-5ab793890df1/linked_in_profile)
+- **Certified Phishing Prevention Specialist (CPPS)** — Hack & Fix Academy · ID de credencial: `7456-3948-3748-7782` · 
+
+## Construyamos algo
+
+Busco mi primera oportunidad profesional en el sector tecnológico: unas prácticas o un puesto junior donde pueda resolver problemas reales, aprender de un equipo con más experiencia y aportar comunicación clara y calma desde el primer día.
+
+Si estás construyendo algo en datos, cloud o IA y buscas a alguien que aprenda rápido y mantenga la calma, hablemos: puedes encontrarme en [LinkedIn](https://www.linkedin.com/in/nieves-casado/).
 
 <div align="center">
-  <sub>Nieves Casado Vicente · Spain · Open to new opportunities</sub>
+  <sub>Nieves Casado Vicente · España · Abierta a nuevas oportunidades</sub>
 </div>
-
-
-<!--
-**nievescv/nievescv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
