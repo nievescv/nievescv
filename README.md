@@ -62,7 +62,7 @@ Un laboratorio local de Kubernetes construido con **k3d** para una empresa ficti
 
 ### [biblioteca-municipal-kubernetes](https://github.com/nievescv/biblioteca-municipal-kubernetes)
 
-Un laboratorio de Kubernetes para los servicios internos de una biblioteca municipal: una web nginx y un catálogo simulado, con una base **Kustomize** reutilizable y dos overlays (desarrollo y producción). Un **Makefile** concentra el ciclo de vida —validación, despliegue, pruebas, estado y borrado— y el repositorio documenta siete comprobaciones reales sobre k3d, desde la convivencia de ambos entornos hasta el fallo controlado de la validación.
+Un laboratorio de Kubernetes para los servicios internos de una biblioteca municipal: una web nginx y un catálogo simulado, con una base **Kustomize** reutilizable y dos overlays (desarrollo y producción). Un **Makefile** concentra el ciclo de vida (validación, despliegue, pruebas, estado y borrado) y el repositorio documenta siete comprobaciones reales sobre k3d, desde la convivencia de ambos entornos hasta el fallo controlado de la validación.
 
 `Kubernetes` · `Kustomize` · `Make` · `nginx` · `k3d` / `k3s`
 
