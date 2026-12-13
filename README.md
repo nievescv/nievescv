@@ -75,6 +75,12 @@ Un caso de estudio reproducible sobre el dataset **Bank Marketing** de UCI (41.1
 
 `Python` · `pandas` · `scikit-learn` · `Jupyter` · `EDA` · `Fairness`
 
+### [online-retail-batch-aws](https://github.com/nievescv/online-retail-batch-aws)
+
+Un pipeline batch de extremo a extremo sobre **Online Retail II** (1.067.371 transacciones, 2009–2011): Data Lake en **S3**, catalogación con **Glue**, auditoría con **Glue Data Quality**, limpieza con **Spark** a **Parquet + Snappy**, consultas en **Athena** y cuadro de mando en **Power BI**. La auditoría inicial da un 40 % de calidad y destapa precios negativos y clientes anónimos; el pipeline los trata antes de calcular los KPIs: 18,96 M€ en el top 10 de países, 52.610 pedidos y un 87,2 % de ingresos concentrado en Reino Unido.
+
+`AWS` · `S3` · `Glue` · `Athena` · `Spark` · `Power BI` · `Big Data` · `Data Quality`
+
 ## Certificaciones
 
 - **AWS Academy Graduate - Cloud Foundations - Training Badge** — AWS Academy · [credencial en Credly](https://www.credly.com/badges/76be91a4-7724-4fd2-99c1-5ab793890df1/linked_in_profile)
