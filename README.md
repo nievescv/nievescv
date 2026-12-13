@@ -32,9 +32,9 @@ El hilo conductor: quiero trabajar donde se encuentran **datos, infraestructura 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **Profundizando en**<br>
 `AWS` · `arquitectura cloud` · `pipelines de datos` · `MLOps`
@@ -65,9 +65,15 @@ Un laboratorio local de Kubernetes construido con **k3d** para una empresa ficti
 
 ### [biblioteca-municipal-kubernetes](https://github.com/nievescv/biblioteca-municipal-kubernetes)
 
-Un laboratorio de Kubernetes para los servicios internos de una biblioteca municipal: una web nginx y un catálogo simulado, con una base **Kustomize** reutilizable y dos overlays (desarrollo y producción). Un **Makefile** concentra el ciclo de vida (validación, despliegue, pruebas, estado y borrado) y el repositorio documenta siete comprobaciones reales sobre k3d, desde la convivencia de ambos entornos hasta el fallo controlado de la validación.
+Un laboratorio de Kubernetes para los servicios internos de una biblioteca municipal: una web nginx y un catálogo simulado, con una base **Kustomize** reutilizable y dos overlays (desarrollo y producción). Un **Makefile** concentra el ciclo de vida —validación, despliegue, pruebas, estado y borrado— y el repositorio documenta siete comprobaciones reales sobre k3d, desde la convivencia de ambos entornos hasta el fallo controlado de la validación.
 
 `Kubernetes` · `Kustomize` · `Make` · `nginx` · `k3d` / `k3s`
+
+### [bank-marketing-eda](https://github.com/nievescv/bank-marketing-eda)
+
+Un caso de estudio reproducible sobre el dataset **Bank Marketing** de UCI (41.188 contactos): análisis exploratorio, detección de *target leakage* en `duration`, tratamiento explícito de ausencias encubiertas, medición de sesgo por estado civil y edad, ingeniería de características y un pipeline de scikit-learn. Sin la variable con fuga, el modelo obtiene **AUC 0,805**; incluirla lo infla hasta **0,943**.
+
+`Python` · `pandas` · `scikit-learn` · `Jupyter` · `EDA` · `Fairness`
 
 ## Certificaciones
 
